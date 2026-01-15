@@ -1,0 +1,11 @@
+langchain
+langgraph
+openai
+langchain-openai
+langchain_community
+pypdf
+fastapi
+uvicorn
+python-dotenv
+faiss-cpu
+streamlit
