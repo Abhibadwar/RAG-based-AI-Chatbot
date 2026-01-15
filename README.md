@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/331e725f-8a0a-4afd-a916-ea27db35d4e6
+
 # RAG‑based AI Chatbot 
 
 ---
